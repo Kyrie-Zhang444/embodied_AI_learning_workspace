@@ -26,3 +26,4 @@
 | 2026-06-08 | 小端序 `int16_t` 解析 | Lesson 04 | 2026-06-09, 2026-06-11, 2026-06-15 | 解释为什么 `0xC4 0x09` 组合为 `2500`，并手写 `(low | high << 8)` | 待复习 |
 | 2026-06-08 | 协议 checksum 计算 | Lesson 04 | 2026-06-09, 2026-06-11, 2026-06-15 | 手算温度帧和 IMU 帧 checksum，说明 checksum 不包含帧头和 checksum 本身 | 待复习 |
 | 2026-06-08 | Git 远端跟踪关系 | Lesson 06 | 2026-06-09, 2026-06-11, 2026-06-15 | 解释 `main...origin/main`、`git push -u origin main` 和 upstream tracking 的含义 | 待复习 |
+| 2026-06-08 | VS Code Git 图形界面与 Git 模型 | Git 偏好反馈 | 2026-06-09, 2026-06-11, 2026-06-15 | 说明 VS Code 的暂存、提交、同步分别对应 `git add`、`git commit`、`git push/pull` | 待复习 |
